@@ -2,7 +2,7 @@
 name: ask-before-spending
 description: Stop and get the person's yes before any action that spends money or adds a cost that keeps running. Use before buying anything (domains, credits, seats, plan upgrades), creating billed cloud resources (servers, databases, workers, GPUs), adding or changing CI workflows, triggers, runners or parallel jobs, scheduling cron jobs, heartbeats or polling, calling a paid API in a loop or in bulk, or changing a budget, spending cap or usage limit.
 metadata:
-  source: https://heyderekj.com/skills/ask-before-spending/
+  source: https://heyderekj.com/basic-skills/ask-before-spending/
   version: "1.1"
 ---
 

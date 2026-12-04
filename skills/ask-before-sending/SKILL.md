@@ -2,7 +2,7 @@
 name: ask-before-sending
 description: Stop and get the person's yes before sending any message that someone else will read. Use before sending or replying to email, posting in Slack, Teams or Discord, sending texts or DMs, commenting on or reviewing issues and pull requests, sending invites or share links, publishing social posts, or triggering emails, SMS or push notifications from an app to real people.
 metadata:
-  source: https://heyderekj.com/skills/ask-before-sending/
+  source: https://heyderekj.com/basic-skills/ask-before-sending/
   version: "1.1"
 ---
 

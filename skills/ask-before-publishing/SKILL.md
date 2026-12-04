@@ -2,7 +2,7 @@
 name: ask-before-publishing
 description: Stop and get the person's yes before making anything live or public. Use before deploying to production, pushing or merging into a branch that deploys (main, production), publishing a post, page or newsletter, releasing a package or app version (npm publish, gh release, app store), making a repository, file or link public, changing DNS or redirects, or turning on a feature flag for real users.
 metadata:
-  source: https://heyderekj.com/skills/ask-before-publishing/
+  source: https://heyderekj.com/basic-skills/ask-before-publishing/
   version: "1.1"
 ---
 

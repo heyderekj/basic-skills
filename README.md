@@ -9,7 +9,7 @@ Small skills that make your AI stop and ask before it does something with real c
 | [ask-before-deleting](skills/ask-before-deleting/SKILL.md) | deletes or overwrites anything it didn't make |
 | [ask-before-publishing](skills/ask-before-publishing/SKILL.md) | deploys, publishes or makes anything public |
 
-The story behind each one is at [heyderekj.com/skills](https://heyderekj.com/skills/).
+The story behind each one is at [heyderekj.com/basic-skills](https://heyderekj.com/basic-skills/).
 
 ## Install
 

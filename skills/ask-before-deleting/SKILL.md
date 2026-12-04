@@ -2,7 +2,7 @@
 name: ask-before-deleting
 description: Stop and get the person's yes before deleting or overwriting anything you didn't create in this task. Use before rm -rf or cleanup scripts, overwriting files, DROP, TRUNCATE or DELETE queries, migrations that drop columns or tables, database resets, deleting git branches or tags, force-pushing, git reset --hard or git clean, deleting cloud resources, buckets, volumes, backups or DNS records, or emptying a trash or archive.
 metadata:
-  source: https://heyderekj.com/skills/ask-before-deleting/
+  source: https://heyderekj.com/basic-skills/ask-before-deleting/
   version: "1.1"
 ---
 
