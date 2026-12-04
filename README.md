@@ -9,6 +9,10 @@ Small skills that make your AI stop and ask before it does something with real c
 | [ask-before-deleting](skills/ask-before-deleting/SKILL.md) | deletes or overwrites anything it didn't make |
 | [ask-before-publishing](skills/ask-before-publishing/SKILL.md) | deploys, publishes or makes anything public |
 
+## How they ask
+
+Each ask explains itself: what the agent wants to do, what it touches, how to undo it, and two to four options with the one it would pick and why. Where your agent has a built-in question tool (`AskUserQuestion` in Claude Code, `request_user_input` in Codex, `AskQuestion` in Cursor, `ask_user` in Gemini CLI), the skills use it, so you answer with a button. In plan mode, the step goes in the plan, marked as needing your yes.
+
 The story behind each one is at [heyderekj.com/basic-skills](https://heyderekj.com/basic-skills/).
 
 ## Install
