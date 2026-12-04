@@ -1,0 +1,17 @@
+{
+  "name": "basic-skills",
+  "version": "1.2.0",
+  "description": "Ask before spending, sending, deleting and publishing.",
+  "author": {
+    "name": "Derek Castelli"
+  },
+  "homepage": "https://heyderekj.com/basic-skills/",
+  "repository": "https://github.com/heyderekj/basic-skills",
+  "keywords": [
+    "skills",
+    "human-in-the-loop",
+    "safety",
+    "agents"
+  ],
+  "license": "MIT"
+}
