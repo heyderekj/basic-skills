@@ -1,17 +1,17 @@
 # Basic skills
 
-Small skills that make your AI stop and ask before it does something with real consequences.
+Four skills that teach your agent when to ask before it spends, sends, deletes, or publishes. Use your agent’s tool permissions or hooks to enforce blocks.
 
 | Skill | Your AI asks before it… |
 | --- | --- |
 | [ask-before-spending](skills/ask-before-spending/SKILL.md) | buys something or adds a cost that keeps running |
 | [ask-before-sending](skills/ask-before-sending/SKILL.md) | sends a message someone else will read |
-| [ask-before-deleting](skills/ask-before-deleting/SKILL.md) | deletes or overwrites anything it didn't make |
-| [ask-before-publishing](skills/ask-before-publishing/SKILL.md) | deploys, publishes or makes anything public |
+| [ask-before-deleting](skills/ask-before-deleting/SKILL.md) | deletes existing data or discards unsaved work |
+| [ask-before-publishing](skills/ask-before-publishing/SKILL.md) | goes live or exposes work to a new audience |
 
 ## How they ask
 
-Each ask explains itself: what the agent wants to do, what it touches, how to undo it, and two to four options with the one it would pick and why. Where your agent has a built-in question tool (`AskUserQuestion` in Claude Code, `request_user_input` in Codex, `AskQuestion` in Cursor, `ask_user` in Gemini CLI), the skills use it, so you answer with a button. In plan mode, the step goes in the plan, marked as needing your yes.
+Each ask explains what will happen, what it affects, how to undo it, and which option the agent recommends. The agent can use its built-in question tool when available. In plan mode, it can put the same decision in the plan for approval.
 
 The story behind each one is at [heyderekj.com/basic-skills](https://heyderekj.com/basic-skills/).
 
@@ -38,7 +38,11 @@ Add `--skill ask-before-spending` to pick one.
 
 An agent loads a skill when it thinks the skill applies. As a backstop, add this line to your `CLAUDE.md` or `AGENTS.md`:
 
-> Before you spend money, send anything someone else will read, delete or overwrite anything you didn't create, or deploy or publish anything, stop, show me exactly what will happen, and wait for my yes. Follow the ask-before-* skills.
+> Before spending money, sending something others will receive, deleting existing data or discarding unsaved work, or making something live or newly visible, check whether I already approved the specific action and its material effects. If I did, proceed within that scope. Otherwise show me what will happen and wait for my yes. Ask again if a material detail changes. Follow the applicable ask-before-* skills.
+
+## Behavior tests
+
+[Run the Claude Code evals](evals/README.md) to compare sessions with and without the skills.
 
 ## Visual checks
 
