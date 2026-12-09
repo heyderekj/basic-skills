@@ -1,6 +1,6 @@
 {
   "name": "basic-skills",
-  "description": "Human-in-the-loop skills: your AI stops and asks before it spends, sends, deletes or publishes.",
+  "description": "Four skills that tell your agent when to ask before spending, sending, deleting, or publishing.",
   "owner": { "name": "Derek Castelli" },
   "plugins": [
     {

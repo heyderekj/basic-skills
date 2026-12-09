@@ -1,6 +1,6 @@
 # Basic skills
 
-Four skills that teach your agent when to ask before it spends, sends, deletes, or publishes. Use your agent’s tool permissions or hooks to enforce blocks.
+Four skills that tell your agent when to ask before spending, sending, deleting, or publishing. Use your agent’s tool permissions or hooks to enforce blocks.
 
 | Skill | Your AI asks before it… |
 | --- | --- |
