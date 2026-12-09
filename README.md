@@ -1,4 +1,4 @@
-# Basic skills
+# Basic Skills
 
 Four skills that tell your agent when to ask before spending, sending, deleting, or publishing. Use your agent’s tool permissions or hooks to enforce blocks.
 
